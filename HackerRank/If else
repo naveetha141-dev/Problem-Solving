@@ -20,7 +20,7 @@ public class Solution {
         if(N%2==0 ){
             if(2<N && N<5)
             System.out.print("Not Weird");
-            if(6<N && N<20)
+            if(6<N && N<=20)
             System.out.print("Weird");
             if(N>20)
          System.out.print("Not Weird"); 
